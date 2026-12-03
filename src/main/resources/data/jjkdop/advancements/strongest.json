@@ -1,0 +1,23 @@
+{
+  "display": {
+    "icon": {
+      "item": "jjkdop:technique_book"
+    },
+    "title": {
+      "translate": "advancement.jjkdop.strongest"
+    },
+    "description": {
+      "translate": "advancement.jjkdop.strongest.desc"
+    },
+    "frame": "challenge",
+    "background": "minecraft:textures/gui/advancements/backgrounds/end.png",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "broke_free": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

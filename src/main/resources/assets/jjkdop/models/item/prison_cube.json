@@ -1,0 +1,14 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "jjkdop:item/prison_cube"
+  },
+  "overrides": [
+    {
+      "predicate": {
+        "jjkdop:filled": 1
+      },
+      "model": "jjkdop:item/prison_cube_filled"
+    }
+  ]
+}
